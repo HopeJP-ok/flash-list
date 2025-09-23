@@ -1587,11 +1587,19 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@quilted/react-testing@0.5.27":
-  version "0.5.27"
-  resolved "https://registry.yarnpkg.com/@quilted/react-testing/-/react-testing-0.5.27.tgz#ba0f3127bba5b076bd4a714f8c89ec345766bcaf"
-  integrity sha512-DR/mJAI6Qv3QDLRmZt0PNgdaCiCPA70dVubzXSl9XSZk4DFULp4v/C3fEnWu4hsuEAd1fVj88HDKvAMDT2tT3w==
+"@quilted/preact-testing@^0.1.8":
+  version "0.1.8"
+  resolved "https://registry.yarnpkg.com/@quilted/preact-testing/-/preact-testing-0.1.8.tgz#f60932e2093df32d595a7f155b355c2b4e13ed86"
+  integrity sha512-DqLMj2+Ht6ePzmCrkUBQhiOqqE/cpV/ctiYhOz9oircSqUFx3wFEVEAVaAxhi+3a1JOfJ8zj8n/kBNIiZ/CkNg==
   dependencies:
+    jest-matcher-utils "^27.0.0"
+
+"@quilted/react-testing@0.6.12":
+  version "0.6.12"
+  resolved "https://registry.yarnpkg.com/@quilted/react-testing/-/react-testing-0.6.12.tgz#9f3afa7f79a33eb47184a0fa044f4352f9b93f05"
+  integrity sha512-UkiVWEUKvN0DspZ+tjQLHUV9qq5vZJSOTM2DbMkWg6MKgF/8vQmpKyZqQ2DcOg9DNIl6XOqXJMvWhb9fqheE/w==
+  dependencies:
+    "@quilted/preact-testing" "^0.1.8"
     jest-matcher-utils "^27.0.0"
 
 "@react-native-community/cli-clean@11.3.10":
