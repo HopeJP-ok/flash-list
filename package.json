@@ -59,7 +59,7 @@
   "devDependencies": {
     "@babel/core": "^7.18.5",
     "@babel/runtime": "^7.18.3",
-    "@quilted/react-testing": "0.5.27",
+    "@quilted/react-testing": "0.6.12",
     "@react-native-community/eslint-config": "^3.0.3",
     "@shopify/eslint-plugin": "^41.3.1",
     "@types/jest": "^29.5.10",
